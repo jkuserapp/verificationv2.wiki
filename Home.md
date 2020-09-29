@@ -1,0 +1,1 @@
+Witaj w Wiki Weryfikacja v2 tu będą dodawane różne informacje o programie
